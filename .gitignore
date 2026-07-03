@@ -1,0 +1,10 @@
+app/.env
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+vectorstore/
+.venv/
+venv/
+*.ipynb
+.ipynb_checkpoints/
